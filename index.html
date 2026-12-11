@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>pref1r — software</title>
+  <meta name="description" content="pref1r. Small tools, web experiments, and open source work.">
+  <style>
+    :root { color-scheme: light dark; --bg: #f7f7f5; --fg: #1b1b19; --muted: #5c5c57; --line: #d8d8d2; --accent: #2a5d8f; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #151515; --fg: #ecece8; --muted: #a3a39d; --line: #34343a; --accent: #8bbbe8; } }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    .skip { position: absolute; left: -9999px; }
+    .skip:focus { left: 1rem; top: 1rem; background: var(--fg); color: var(--bg); padding: .5rem .75rem; z-index: 10; }
+    .wrap { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+    header { padding: 4.5rem 0 2rem; border-bottom: 1px solid var(--line); }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; letter-spacing: -.02em; margin: 0 0 .5rem; }
+    .tagline { color: var(--muted); font-size: 1.15rem; margin: 0; }
+    nav { display: flex; flex-wrap: wrap; gap: 1.25rem; margin-top: 1.75rem; }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: .18em; }
+    a:hover { text-decoration-thickness: 2px; }
+    main { padding: 2rem 0 3rem; }
+    section + section { margin-top: 2.5rem; }
+    h2 { font-size: 1rem; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); margin: 0 0 1rem; }
+    p { margin: 0 0 1rem; }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li { padding: .9rem 0; border-top: 1px solid var(--line); }
+    li:last-child { border-bottom: 1px solid var(--line); }
+    li strong { display: block; font-weight: 600; }
+    li span { display: block; color: var(--muted); font-size: .95rem; }
+    footer { border-top: 1px solid var(--line); padding: 1.5rem 0 2.5rem; color: var(--muted); font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header>
+      <h1>pref1r</h1>
+      <p class="tagline">Small tools, web experiments, and open source tinkering.</p>
+      <nav aria-label="Site links">
+        <a href="https://github.com/iusenvimbtw">GitHub</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section aria-labelledby="about">
+        <h2 id="about">About</h2>
+        <p>Things I build and poke at, mostly small web apps and browser tooling. Everything here is open source and non-commercial.</p>
+      </section>
+      <section aria-labelledby="elsewhere">
+        <h2 id="elsewhere">Elsewhere</h2>
+        <p>Find the code on <a href="https://github.com/iusenvimbtw">GitHub</a>.</p>
+      </section>
+    </main>
+    <footer>Built with plain HTML and CSS.</footer>
+  </div>
+</body>
+</html>
